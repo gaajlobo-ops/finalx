@@ -6,9 +6,9 @@
 
 ## Instalación
 
-```bash $ git clone https://github.com/SamaelAS/Sdominio```
+```bash $ git clone https://github.com/gaajlobo-ops/finalx```
 
-```bash $ cd Sdomin```
+```bash $ cd finalx```
 
 ```bash $ pip3 install -r requirements.txt```
 
