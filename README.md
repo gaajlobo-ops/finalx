@@ -1,0 +1,2 @@
+# finalx
+script termux 
